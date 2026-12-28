@@ -1,0 +1,3 @@
+Live · Reviewer can read the decision and 0 of 6 fields. Deployer lacks decision access. No public decryption grant on these 7 handles. Decision handle 0xd92f3896f4e9ea4cf46097ac8adff6c3ba56407e3cff00000000000000610000
+PASS · Encrypted in a browser worker. Three handles and a 294 byte proof. No invoice submitted. 0x9cad7ad7c359bae5184878f8190fd70d0bffc17f1c0200000000000000610500
+UX PASS

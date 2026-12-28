@@ -1,0 +1,30 @@
+
+> test
+> hardhat test
+
+
+
+  Same Total | Zama Hardhat MOCK ONLY
+    ✔ rejects invalid cents, fractions, negative, out-of-range and missing fields
+    ✔ correct => match (172ms)
+    ✔ same total changed terms => hold (104ms)
+    ✔ one cent inflated => hold (116ms)
+    ✔ underclaim => hold (110ms)
+    ✔ short delivery => hold (146ms)
+    ✔ rate only => hold (88ms)
+    ✔ units only => hold (166ms)
+    ✔ 2^32 product => match (70ms)
+    ✔ truncated to zero => hold (76ms)
+    ✔ zero units => hold (58ms)
+    ✔ zero rate => hold (74ms)
+    ✔ wide product => match (56ms)
+    ✔ truncated product => hold (74ms)
+    ✔ denies 5 non-reviewers and all 6 raw fields to reviewer (84ms)
+    ✔ new job reviewer cannot read old result and vice versa (124ms)
+    ✔ rejects duplicate jobs, role collision, wrong caller, incomplete, reused slot and cross-job replay
+    ✔ rejects proof bound to another signer
+    ✔ expired job never yields decision
+
+
+  19 passing (2s)
+

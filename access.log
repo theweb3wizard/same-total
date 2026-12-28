@@ -1,0 +1,27 @@
+reviewer {
+  '0x4610ed1a0e7f5d2e29d799e23e700140482510c2fbff00000000000000610000': true
+negative 0 NotEntitledError Account 0x10695290A976c831bB2cf5ceE15A13C68fBF96DA is not entitled to decrypt encryp
+negative 4 NotEntitledError Account 0x762Ff162211a334E1F18dcD51482BAF276A1FF30 is not entitled to decrypt encryp
+negative 4 NotEntitledError Account 0x762Ff162211a334E1F18dcD51482BAF276A1FF30 is not entitled to decrypt encryp
+negative 4 NotEntitledError Account 0x762Ff162211a334E1F18dcD51482BAF276A1FF30 is not entitled to decrypt encryp
+negative 4 NotEntitledError Account 0x762Ff162211a334E1F18dcD51482BAF276A1FF30 is not entitled to decrypt encryp
+negative 4 NotEntitledError Account 0x762Ff162211a334E1F18dcD51482BAF276A1FF30 is not entitled to decrypt encryp
+negative 4 NotEntitledError Account 0x762Ff162211a334E1F18dcD51482BAF276A1FF30 is not entitled to decrypt encryp
+reviewer {
+  '0xef58e44ba4a4363648076c36ebe7f806bf04acadf7ff00000000000000610000': false
+negative 0 NotEntitledError Account 0x10695290A976c831bB2cf5ceE15A13C68fBF96DA is not entitled to decrypt encryp
+negative 4 NotEntitledError Account 0x762Ff162211a334E1F18dcD51482BAF276A1FF30 is not entitled to decrypt encryp
+negative 4 NotEntitledError Account 0x762Ff162211a334E1F18dcD51482BAF276A1FF30 is not entitled to decrypt encryp
+negative 4 NotEntitledError Account 0x762Ff162211a334E1F18dcD51482BAF276A1FF30 is not entitled to decrypt encryp
+negative 4 NotEntitledError Account 0x762Ff162211a334E1F18dcD51482BAF276A1FF30 is not entitled to decrypt encryp
+negative 4 NotEntitledError Account 0x762Ff162211a334E1F18dcD51482BAF276A1FF30 is not entitled to decrypt encryp
+negative 4 NotEntitledError Account 0x762Ff162211a334E1F18dcD51482BAF276A1FF30 is not entitled to decrypt encryp
+reviewer {
+  '0xd92f3896f4e9ea4cf46097ac8adff6c3ba56407e3cff00000000000000610000': false
+negative 0 NotEntitledError Account 0x10695290A976c831bB2cf5ceE15A13C68fBF96DA is not entitled to decrypt encryp
+negative 4 NotEntitledError Account 0x762Ff162211a334E1F18dcD51482BAF276A1FF30 is not entitled to decrypt encryp
+negative 4 NotEntitledError Account 0x762Ff162211a334E1F18dcD51482BAF276A1FF30 is not entitled to decrypt encryp
+negative 4 NotEntitledError Account 0x762Ff162211a334E1F18dcD51482BAF276A1FF30 is not entitled to decrypt encryp
+negative 4 NotEntitledError Account 0x762Ff162211a334E1F18dcD51482BAF276A1FF30 is not entitled to decrypt encryp
+negative 4 NotEntitledError Account 0x762Ff162211a334E1F18dcD51482BAF276A1FF30 is not entitled to decrypt encryp
+negative 4 NotEntitledError Account 0x762Ff162211a334E1F18dcD51482BAF276A1FF30 is not entitled to decrypt encryp
